@@ -7,9 +7,17 @@ Welcome to the AdminTool wiki!
 * 201935104 이윤서
 * 201935125 정규원
 
-## Set the role for each member
+## Progress
+* Set the role for each member
+* Development planning
+* Data Survey for Development
 
-Common role: fingerprinting & 
+# 11th week
+
+# 12th week
+
+# 13th week
+
 
 
 
