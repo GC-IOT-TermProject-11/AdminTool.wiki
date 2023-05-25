@@ -19,9 +19,11 @@
 ## Completed task
 * Admin app testing
 After selecting the floor and room using the spinner, press the start button to find the Rssi value of the GC_free_WiFi and display the distance.
+
 ![wiki1](https://github.com/GC-IOT-TermProject-11/AdminTool/assets/101577272/65ed912a-0560-4755-8843-68f56fd4b4a1)
 * Integrate Firebase
 Integrate with Firebase to test if the values in your app are being updated correctly.
+
 ![firebase](https://github.com/GC-IOT-TermProject-11/AdminTool/assets/101577272/5a1acfc2-81b8-416c-a83e-9f1896d48489)
 
 
