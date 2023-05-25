@@ -1,5 +1,3 @@
-Welcome to the AdminTool wiki!
-
 # 10th week
 ## Team composition 
 * 201835449 민기
@@ -15,8 +13,15 @@ Welcome to the AdminTool wiki!
 # 11th week
 
 # 12th week
+## Progress
+* Fingerprinting on the 4th and 5th floors of the AI building
+* Convert json file to csv file
 
 # 13th week
+## Progress
+* Complete current location prediction model
+* Model evaluation
+> We trained a random forest model using a dataset that contains the BSSID (Basic Service Set Identifier) values and RSSI (Received Signal Strength Indicator) values of all gc_free_wifi networks measured 30 times in each classroom from the current location.
 
 
 
